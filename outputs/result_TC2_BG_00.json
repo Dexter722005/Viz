@@ -1,0 +1,573 @@
+{
+  "real_image": "TestCase2/BG_00.png",
+  "cad_image": "TestCase2/FG_00.png",
+  "mask_image": "TestCase2/Mask_00_00.bmp",
+  "output_image": "outputs/result_TC2_BG_00.png",
+  "counts": {
+    "total_in_json": 32,
+    "present": 19,
+    "absent": 3,
+    "occluded": 10
+  },
+  "absent_parts": [
+    "Nuts_M8_3",
+    "Bolts_M8_2",
+    "Bolts_M8_1"
+  ],
+  "occluded_parts": [
+    "Side cover 2",
+    "Large_washer-2",
+    "Large_washer-5",
+    "Nuts_M10_5",
+    "Nuts_M10_3",
+    "Nuts_M10_2",
+    "Bolts_M10_2",
+    "Nuts_M8_6",
+    "Bolts_M8_6",
+    "Bolts_M8_5"
+  ],
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "Side cover 2",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 2,
+      "name": "Side cover-1",
+      "status": "PRESENT",
+      "pixels": 543870,
+      "bbox": [
+        1038,
+        622,
+        1914,
+        1319
+      ],
+      "metrics": {
+        "std": 10.76,
+        "mad": 4.0,
+        "dyn_range": 19.0,
+        "mean_gm": 0.63,
+        "flat_frac": 0.81,
+        "ring_gm": 3.3,
+        "cad_ring_gm": 7.36
+      }
+    },
+    {
+      "stencil_value": 3,
+      "name": "Large_washer-2",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 4,
+      "name": "Large_washer-3",
+      "status": "PRESENT",
+      "pixels": 40,
+      "bbox": [
+        547,
+        1337,
+        585,
+        1468
+      ],
+      "metrics": {
+        "std": 51.61,
+        "mad": 42.0,
+        "dyn_range": 145.15,
+        "mean_gm": 6.12,
+        "flat_frac": 0.12,
+        "ring_gm": 5.73,
+        "cad_ring_gm": 14.45
+      }
+    },
+    {
+      "stencil_value": 5,
+      "name": "Large_washer-4",
+      "status": "PRESENT",
+      "pixels": 37,
+      "bbox": [
+        504,
+        435,
+        541,
+        559
+      ],
+      "metrics": {
+        "std": 52.0,
+        "mad": 16.0,
+        "dyn_range": 127.6,
+        "mean_gm": 3.76,
+        "flat_frac": 0.11,
+        "ring_gm": 5.06,
+        "cad_ring_gm": 11.37
+      }
+    },
+    {
+      "stencil_value": 6,
+      "name": "Large_washer-5",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 7,
+      "name": "Large_washer-1",
+      "status": "PRESENT",
+      "pixels": 58,
+      "bbox": [
+        547,
+        1332,
+        573,
+        1467
+      ],
+      "metrics": {
+        "std": 47.62,
+        "mad": 48.5,
+        "dyn_range": 126.3,
+        "mean_gm": 7.21,
+        "flat_frac": 0.1,
+        "ring_gm": 6.19,
+        "cad_ring_gm": 15.43
+      }
+    },
+    {
+      "stencil_value": 8,
+      "name": "Small_Washer_2",
+      "status": "PRESENT",
+      "pixels": 1513,
+      "bbox": [
+        534,
+        288,
+        2372,
+        1611
+      ],
+      "metrics": {
+        "std": 64.88,
+        "mad": 21.0,
+        "dyn_range": 180.0,
+        "mean_gm": 3.33,
+        "flat_frac": 0.49,
+        "ring_gm": 3.74,
+        "cad_ring_gm": 12.5
+      }
+    },
+    {
+      "stencil_value": 9,
+      "name": "Small_Washer_1",
+      "status": "PRESENT",
+      "pixels": 1000,
+      "bbox": [
+        504,
+        413,
+        1914,
+        1319
+      ],
+      "metrics": {
+        "std": 30.78,
+        "mad": 14.0,
+        "dyn_range": 112.05,
+        "mean_gm": 2.49,
+        "flat_frac": 0.33,
+        "ring_gm": 3.06,
+        "cad_ring_gm": 7.46
+      }
+    },
+    {
+      "stencil_value": 10,
+      "name": "Nuts_M10_5",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 11,
+      "name": "Nuts_M10_4",
+      "status": "PRESENT",
+      "pixels": 24,
+      "bbox": [
+        547,
+        1359,
+        574,
+        1467
+      ],
+      "metrics": {
+        "std": 43.95,
+        "mad": 35.5,
+        "dyn_range": 132.65,
+        "mean_gm": 6.88,
+        "flat_frac": 0.04,
+        "ring_gm": 7.51,
+        "cad_ring_gm": 14.31
+      }
+    },
+    {
+      "stencil_value": 12,
+      "name": "Nuts_M10_3",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 13,
+      "name": "Nuts_M10_2",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 14,
+      "name": "Nuts_M10_1",
+      "status": "PRESENT",
+      "pixels": 60,
+      "bbox": [
+        504,
+        413,
+        544,
+        559
+      ],
+      "metrics": {
+        "std": 53.25,
+        "mad": 23.0,
+        "dyn_range": 132.1,
+        "mean_gm": 2.6,
+        "flat_frac": 0.3,
+        "ring_gm": 3.62,
+        "cad_ring_gm": 12.87
+      }
+    },
+    {
+      "stencil_value": 15,
+      "name": "Bolts_M10_5",
+      "status": "PRESENT",
+      "pixels": 4292,
+      "bbox": [
+        548,
+        1163,
+        1871,
+        1467
+      ],
+      "metrics": {
+        "std": 48.88,
+        "mad": 35.0,
+        "dyn_range": 168.0,
+        "mean_gm": 5.22,
+        "flat_frac": 0.17,
+        "ring_gm": 6.0,
+        "cad_ring_gm": 12.88
+      }
+    },
+    {
+      "stencil_value": 16,
+      "name": "Bolts_M10_4",
+      "status": "PRESENT",
+      "pixels": 1746,
+      "bbox": [
+        534,
+        288,
+        2371,
+        1611
+      ],
+      "metrics": {
+        "std": 62.16,
+        "mad": 25.0,
+        "dyn_range": 178.0,
+        "mean_gm": 2.96,
+        "flat_frac": 0.51,
+        "ring_gm": 3.18,
+        "cad_ring_gm": 12.21
+      }
+    },
+    {
+      "stencil_value": 17,
+      "name": "Bolts_M10_3",
+      "status": "PRESENT",
+      "pixels": 787,
+      "bbox": [
+        539,
+        413,
+        1915,
+        1320
+      ],
+      "metrics": {
+        "std": 26.56,
+        "mad": 17.0,
+        "dyn_range": 68.7,
+        "mean_gm": 2.74,
+        "flat_frac": 0.33,
+        "ring_gm": 2.86,
+        "cad_ring_gm": 4.91
+      }
+    },
+    {
+      "stencil_value": 18,
+      "name": "Bolts_M10_2",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 19,
+      "name": "Bolts_M10_1",
+      "status": "PRESENT",
+      "pixels": 4752,
+      "bbox": [
+        505,
+        413,
+        585,
+        1467
+      ],
+      "metrics": {
+        "std": 51.93,
+        "mad": 28.0,
+        "dyn_range": 130.0,
+        "mean_gm": 4.66,
+        "flat_frac": 0.22,
+        "ring_gm": 3.95,
+        "cad_ring_gm": 10.44
+      }
+    },
+    {
+      "stencil_value": 20,
+      "name": "Nuts_M8_6",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 21,
+      "name": "Nuts_M8_5",
+      "status": "PRESENT",
+      "pixels": 66,
+      "bbox": [
+        1080,
+        1167,
+        1195,
+        1300
+      ],
+      "metrics": {
+        "std": 39.33,
+        "mad": 11.5,
+        "dyn_range": 109.75,
+        "mean_gm": 5.8,
+        "flat_frac": 0.06,
+        "ring_gm": 6.76,
+        "cad_ring_gm": 13.26
+      }
+    },
+    {
+      "stencil_value": 22,
+      "name": "Nuts_M8_4",
+      "status": "PRESENT",
+      "pixels": 122,
+      "bbox": [
+        539,
+        414,
+        1871,
+        1294
+      ],
+      "metrics": {
+        "std": 40.41,
+        "mad": 22.5,
+        "dyn_range": 120.95,
+        "mean_gm": 5.83,
+        "flat_frac": 0.11,
+        "ring_gm": 7.08,
+        "cad_ring_gm": 11.29
+      }
+    },
+    {
+      "stencil_value": 23,
+      "name": "Nuts_M8_3",
+      "status": "ABSENT",
+      "pixels": 129,
+      "bbox": [
+        580,
+        650,
+        1192,
+        1461
+      ],
+      "metrics": {
+        "std": 33.39,
+        "mad": 1.0,
+        "dyn_range": 106.6,
+        "mean_gm": 0.94,
+        "flat_frac": 0.62,
+        "ring_gm": 1.28,
+        "cad_ring_gm": 11.9
+      }
+    },
+    {
+      "stencil_value": 24,
+      "name": "Nuts_M8_2",
+      "status": "PRESENT",
+      "pixels": 2267,
+      "bbox": [
+        535,
+        288,
+        2371,
+        1611
+      ],
+      "metrics": {
+        "std": 62.11,
+        "mad": 59.0,
+        "dyn_range": 175.0,
+        "mean_gm": 3.37,
+        "flat_frac": 0.42,
+        "ring_gm": 3.44,
+        "cad_ring_gm": 9.87
+      }
+    },
+    {
+      "stencil_value": 25,
+      "name": "Nuts_M8_1",
+      "status": "PRESENT",
+      "pixels": 30,
+      "bbox": [
+        540,
+        429,
+        545,
+        547
+      ],
+      "metrics": {
+        "std": 15.31,
+        "mad": 6.0,
+        "dyn_range": 49.55,
+        "mean_gm": 2.84,
+        "flat_frac": 0.1,
+        "ring_gm": 4.73,
+        "cad_ring_gm": 8.04
+      }
+    },
+    {
+      "stencil_value": 26,
+      "name": "Bolts_M8_6",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 27,
+      "name": "Bolts_M8_5",
+      "status": "OCCLUDED",
+      "pixels": 0,
+      "bbox": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "status": "PRESENT",
+      "pixels": 11937,
+      "bbox": [
+        580,
+        1167,
+        1195,
+        1456
+      ],
+      "metrics": {
+        "std": 32.67,
+        "mad": 7.0,
+        "dyn_range": 104.0,
+        "mean_gm": 7.15,
+        "flat_frac": 0.09,
+        "ring_gm": 6.24,
+        "cad_ring_gm": 12.81
+      }
+    },
+    {
+      "stencil_value": 29,
+      "name": "Bolts_M8_3",
+      "status": "PRESENT",
+      "pixels": 11617,
+      "bbox": [
+        540,
+        423,
+        1871,
+        1294
+      ],
+      "metrics": {
+        "std": 31.61,
+        "mad": 7.0,
+        "dyn_range": 105.0,
+        "mean_gm": 6.36,
+        "flat_frac": 0.1,
+        "ring_gm": 6.7,
+        "cad_ring_gm": 12.31
+      }
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "status": "ABSENT",
+      "pixels": 12172,
+      "bbox": [
+        1073,
+        651,
+        1192,
+        786
+      ],
+      "metrics": {
+        "std": 10.89,
+        "mad": 6.0,
+        "dyn_range": 33.0,
+        "mean_gm": 2.27,
+        "flat_frac": 0.39,
+        "ring_gm": 1.52,
+        "cad_ring_gm": 13.1
+      }
+    },
+    {
+      "stencil_value": 31,
+      "name": "Bolts_M8_1",
+      "status": "ABSENT",
+      "pixels": 12333,
+      "bbox": [
+        1766,
+        658,
+        1888,
+        791
+      ],
+      "metrics": {
+        "std": 13.9,
+        "mad": 7.0,
+        "dyn_range": 37.0,
+        "mean_gm": 2.28,
+        "flat_frac": 0.4,
+        "ring_gm": 1.12,
+        "cad_ring_gm": 11.19
+      }
+    },
+    {
+      "stencil_value": 32,
+      "name": "Box",
+      "status": "PRESENT",
+      "pixels": 1683406,
+      "bbox": [
+        535,
+        288,
+        2371,
+        1611
+      ],
+      "metrics": {
+        "std": 18.99,
+        "mad": 7.0,
+        "dyn_range": 42.0,
+        "mean_gm": 0.88,
+        "flat_frac": 0.75,
+        "ring_gm": 3.58,
+        "cad_ring_gm": 9.52
+      }
+    }
+  ]
+}
